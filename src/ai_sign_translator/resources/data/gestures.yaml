@@ -1,0 +1,220 @@
+# Gesture Library Configuration
+# Defines all supported sign language gestures
+
+asl_alphabet:
+  A:
+    name: "Letter A"
+    description: "Closed fist with thumb on side"
+    type: "static"
+    difficulty: "easy"
+
+  B:
+    name: "Letter B"
+    description: "Open hand, fingers together, thumb across palm"
+    type: "static"
+    difficulty: "easy"
+
+  C:
+    name: "Letter C"
+    description: "Curved hand forming C shape"
+    type: "static"
+    difficulty: "easy"
+
+  D:
+    name: "Letter D"
+    description: "Index finger up, thumb and fingers form O"
+    type: "static"
+    difficulty: "medium"
+
+  E:
+    name: "Letter E"
+    description: "Fingers curled inward, thumb over fingers"
+    type: "static"
+    difficulty: "medium"
+
+  F:
+    name: "Letter F"
+    description: "Index and thumb form circle, other fingers up"
+    type: "static"
+    difficulty: "medium"
+
+  G:
+    name: "Letter G"
+    description: "Index and thumb pointing, other fingers closed"
+    type: "static"
+    difficulty: "medium"
+
+  H:
+    name: "Letter H"
+    description: "Index and middle finger extended sideways"
+    type: "static"
+    difficulty: "medium"
+
+  I:
+    name: "Letter I"
+    description: "Pinky finger extended, others closed"
+    type: "static"
+    difficulty: "easy"
+
+  J:
+    name: "Letter J"
+    description: "Pinky finger draws J shape"
+    type: "dynamic"
+    difficulty: "hard"
+
+  K:
+    name: "Letter K"
+    description: "Index and middle finger up in V, thumb between"
+    type: "static"
+    difficulty: "hard"
+
+  L:
+    name: "Letter L"
+    description: "Index up, thumb out, forming L"
+    type: "static"
+    difficulty: "easy"
+
+  M:
+    name: "Letter M"
+    description: "Thumb under three fingers"
+    type: "static"
+    difficulty: "medium"
+
+  N:
+    name: "Letter N"
+    description: "Thumb under two fingers"
+    type: "static"
+    difficulty: "medium"
+
+  O:
+    name: "Letter O"
+    description: "All fingers and thumb form O"
+    type: "static"
+    difficulty: "easy"
+
+  P:
+    name: "Letter P"
+    description: "Like K but pointing down"
+    type: "static"
+    difficulty: "hard"
+
+  Q:
+    name: "Letter Q"
+    description: "Like G but pointing down"
+    type: "static"
+    difficulty: "hard"
+
+  R:
+    name: "Letter R"
+    description: "Index and middle crossed"
+    type: "static"
+    difficulty: "medium"
+
+  S:
+    name: "Letter S"
+    description: "Fist with thumb across fingers"
+    type: "static"
+    difficulty: "easy"
+
+  T:
+    name: "Letter T"
+    description: "Thumb between index and middle"
+    type: "static"
+    difficulty: "medium"
+
+  U:
+    name: "Letter U"
+    description: "Index and middle up together"
+    type: "static"
+    difficulty: "easy"
+
+  V:
+    name: "Letter V"
+    description: "Index and middle up in V"
+    type: "static"
+    difficulty: "easy"
+
+  W:
+    name: "Letter W"
+    description: "Index, middle, ring up in W"
+    type: "static"
+    difficulty: "medium"
+
+  X:
+    name: "Letter X"
+    description: "Index bent in hook shape"
+    type: "static"
+    difficulty: "medium"
+
+  Y:
+    name: "Letter Y"
+    description: "Thumb and pinky extended (shaka)"
+    type: "static"
+    difficulty: "easy"
+
+  Z:
+    name: "Letter Z"
+    description: "Index draws Z shape"
+    type: "dynamic"
+    difficulty: "hard"
+
+common_words:
+  HELLO:
+    name: "Hello"
+    description: "Salute motion from forehead"
+    type: "dynamic"
+    difficulty: "easy"
+
+  GOODBYE:
+    name: "Goodbye"
+    description: "Wave motion"
+    type: "dynamic"
+    difficulty: "easy"
+
+  THANK_YOU:
+    name: "Thank You"
+    description: "Fingers to chin, move forward"
+    type: "dynamic"
+    difficulty: "easy"
+
+  PLEASE:
+    name: "Please"
+    description: "Circular motion on chest"
+    type: "dynamic"
+    difficulty: "medium"
+
+  YES:
+    name: "Yes"
+    description: "Fist nods up and down"
+    type: "dynamic"
+    difficulty: "easy"
+
+  NO:
+    name: "No"
+    description: "Index, middle, thumb snap together"
+    type: "dynamic"
+    difficulty: "easy"
+
+  HELP:
+    name: "Help"
+    description: "Fist on flat palm, lift up"
+    type: "static"
+    difficulty: "medium"
+
+  SORRY:
+    name: "Sorry"
+    description: "Fist circles on chest"
+    type: "dynamic"
+    difficulty: "medium"
+
+  LOVE:
+    name: "Love"
+    description: "Cross arms over chest"
+    type: "static"
+    difficulty: "easy"
+
+  FAMILY:
+    name: "Family"
+    description: "F hands form circle"
+    type: "dynamic"
+    difficulty: "hard"
